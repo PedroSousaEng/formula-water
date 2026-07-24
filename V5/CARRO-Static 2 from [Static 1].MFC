@@ -1,0 +1,18 @@
+[StartTime]
+CARRO-Static 2 from [Static 1].MFC=
+[SolverState]
+CARRO-Static 2 from [Static 1].MFC=2
+[MainFrame]
+CARRO-Static 2 from [Static 1].MFC=MCAAAAAAAAAAAAAABAAAAAAAPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPMECAAAAAHEBAAAAAELDAAAAAKBCAAAAA
+[ShowMin]
+CARRO-Static 2 from [Static 1].MFC=yes
+[SolverType]
+CARRO-Static 2 from [Static 1].MFC=Linear Analysis
+[StudyType]
+CARRO-Static 2 from [Static 1].MFC=-1
+[StudyName]
+CARRO-Static 2 from [Static 1].MFC=Static 2 from [Static 1]
+[Solver]
+CARRO-Static 2 from [Static 1].MFC=Sparse
+[Dynamic]
+CARRO-Static 2 from [Static 1].MFC=0
